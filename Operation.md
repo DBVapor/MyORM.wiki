@@ -163,7 +163,5 @@ user.delete(user_delete);
 
  if find, return true :accept: ,if not return false :confused: . When the item not be initialize totally, MyOrm will think you don't care about this item's value.
 
-### 
-
 
 
