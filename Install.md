@@ -24,11 +24,11 @@ Add this in your `pom.xm` in `dependencies`  label
 <dependency>
 	<groupId>com.wangtingzheng</groupId>
 	<artifactId>MyOrm</artifactId>
-	<version>1.0.5</version>
+	<version>1.0.6</version>
 </dependency>
 ```
 
-and refresh you project let IDEA download and load dependency.
+and refresh you project let IDEA download and load dependency.  ***Note***: The latest version package can be check [here](../packages)!!!
 
 ### Crack latest version
 
