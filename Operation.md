@@ -37,7 +37,7 @@ TableApt user = home.newInstance("user");
 or you can use table class directly:
 
 ```java
-TableApt user = home.newInstance(User.class)
+TableApt user = home.newInstance(User.class);
 ```
 
 The statement above will get a tableApt object  which stand for the table called "user".
