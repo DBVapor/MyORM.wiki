@@ -24,6 +24,23 @@ public String openDatabase;
 public String serverTimezone;
 ```
 
+Here is a sample:
+
+```java
+public class MyDatabaseClass extends DatabaseLayer {
+    public ExtendSample(DatabaseConnectionEntity databaseConnectionEntity) {
+        super(databaseConnectionEntity);
+    }
+
+    @Override
+    public Connection getConnection() {
+        Connection connection = null;
+        // put some statements to get connection
+        return connection;
+    }
+}
+```
+
 The meaning of this value has been written [here](./Define#Database). After finishing write database class, you can build your project and pack it to a jar file or upload to remote repository such as `https://mvnrepository.com/` or Github Package.
 
 ## Load your extend class
@@ -31,7 +48,7 @@ The meaning of this value has been written [here](./Define#Database). After fini
 You can add your extend jar to your other project. When you define a database class, you can use:
 
 ```java
-@OrmDatabase(DatabaseTypeEnum.EXTEND,YourDatabaseClass.class)
+@OrmDatabase(DatabaseTypeEnum.EXTEND,MyDatabaseClass.class)
 ```
 
 The first parameter means you use extend database rather than inside database, the second parameter tells MyOrm where the extend database class is.
