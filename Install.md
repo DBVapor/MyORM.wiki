@@ -1,5 +1,3 @@
-# Install
-
 In this page, you will learn how to add MyOrm to your project.
 
 ## IDE

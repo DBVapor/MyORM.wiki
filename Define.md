@@ -1,5 +1,3 @@
-# Define
-
 In this page, you will learn how to define database and table use Class.
 
 ## Table

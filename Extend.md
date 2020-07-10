@@ -1,5 +1,3 @@
-# Extend
-
 In this page, you will learn how to write a extend to make MyOrm supports more database.
 
 ## Create extend project
