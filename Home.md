@@ -1,4 +1,4 @@
-# Need some Guide? Click those:
+# Need some guides? Click those:
 
 - [Install MyORM to your project](./Install)
 - [Define database and table with class](./Define)
